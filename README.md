@@ -87,11 +87,11 @@ My focus is **backend development**, along with **web and mobile applications an
 
 **Architecture**
 
-`MVVM` · `Component-based architecture` · `Monolithic architecture`
+`MVC` · `MVP` · `MVVM` · `MVI` · `Component-based architecture` · `Monolithic architecture`
 
 **Design approach**
 
-`Domain-Driven Design` · `Clean Architecture`
+`Domain-Driven Design` · `Clean Architecture` · `Bounded Contexts`
 
 **APIs**
 
