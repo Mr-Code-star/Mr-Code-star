@@ -51,7 +51,7 @@ My focus is **backend development**, along with **web and mobile applications an
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,cs,ts,dart,kotlin,cpp" alt="Java, C#, TypeScript, Dart, Kotlin, C++" />
+<img src="https://skillicons.dev/icons?i=java,cs,ts,dart,kotlin,cpp,html,css,js" alt="Java, C#, TypeScript, Dart, Kotlin, C++, HTML, CSS, JS" />
 
 </div>
 
