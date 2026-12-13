@@ -85,9 +85,19 @@ My focus is **backend development**, along with **web and mobile applications an
 
 <div align="center">
 
-`Domain-Driven Design` · `Bounded Contexts` · `Clean Architecture` · `MVVM`
+**Architecture**
 
-`REST APIs` · `Monoliths` · `Component-based architecture`
+`MVVM` · `Component-based architecture` · `Monolithic architecture`
+
+**Design approach**
+
+`Domain-Driven Design` · `Clean Architecture`
+
+**APIs**
+
+`REST APIs`
+
+**Testing & workflow**
 
 `JUnit` · `xUnit` · `Postman` · `Git Flow`
 
